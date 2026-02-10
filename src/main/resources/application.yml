@@ -1,0 +1,6 @@
+movie-url: http://localhost:8082/movies
+rating-url: http://localhost:8083/ratings
+
+logging.level.org.springframework.security: DEBUG
+admin.username: naveen
+admin.password: 979
